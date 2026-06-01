@@ -1,0 +1,319 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.nav{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    position: fixed;
+    background-color: white;
+}
+
+nav ul {
+    display: flex;
+    justify-content:space-around;
+    gap: 2em;
+}
+
+nav ul li{
+    list-style: none;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    transition: all .3s ease-in;
+    font-size: 20px;
+}
+nav ul li a:hover{
+    color: bisque;
+    background-color: green;
+    border-radius: 9px;
+    padding: 10px;
+}
+
+.logo{
+   border-radius: 100%;
+    width: 60px;
+    align-content: center;
+    height:auto ;
+    transition: all .3s ease-out;
+    background-color: none;
+}
+
+nav .logo:hover{
+    color: bisque;
+}
+
+.intro{
+    background-color: rgb(255, 227, 205);
+    display: flex;
+    gap: 300px;
+    /* margin:0 9em ; */
+    padding: 4em;
+}
+
+.intro div{
+    align-items: start;
+}
+
+.intro h3{
+    color: black;
+    font-size:30px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 14px 0;
+}
+
+.intro div h2{
+    color: green;
+    font-size: 60px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.intro h4{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 1em 0;
+    font-size: 20px;
+}
+
+.intro button{
+    background-color: transparent;
+    border-radius: 15px;
+    padding: 5px 11px;
+    border: 1px solid black;
+}
+
+.intro img{ 
+    border-radius: 100%;
+    width:40%;
+    height:fit-content;
+    align-self: center;
+    /* animation: moveImage 5s linear I; */
+}
+
+.main-1{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    row-gap: 1em;
+}
+.main-1 h5{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 15px;
+    padding-top: 1em;
+}
+
+.main-1 h3{
+    color: rgb(6, 69, 6);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size:25px;
+}
+
+.shop {
+   display: flex;
+   padding-top: 100px ;
+   justify-content: center;
+   gap: 2em;
+  
+}
+
+.shop div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgb(7, 58, 7);
+    border-radius: 11px;
+    max-width: 25%;
+    max-height: fit-content;
+}
+
+.shop div img{
+    max-width: 40%;
+    max-height: 40%;
+    margin-bottom: -1em;
+    margin-top: -5em;
+}
+
+.shop .third{
+    width: 30%;
+}
+
+.shop div h4{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    font-size: 18px;
+    text-align: center;
+    padding-top: 30px;
+}
+
+.shop div button{
+   background-color: transparent;
+    border: 2px solid white;
+    color: white;
+    border-radius: 7px;
+    padding: 6px 1em;
+    margin: 3em;
+}
+
+
+
+.delivery{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    column-gap: 1em;
+}
+
+.delivery h5{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+    margin-top: 3em;
+    margin-bottom: 1em;
+}
+
+.delivery h3{
+    color: green;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size:40px;
+    text-align: center;
+    margin-bottom: 1em;
+}
+
+.body {
+    display: flex;
+    justify-content: center;
+    column-gap: 2px;
+}
+
+.body div img{
+    width: 80%;
+   margin-left: 4em;
+}
+
+.body .text h4{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 24px;
+    padding: 18px;
+}
+
+.body .text p{
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  padding: 1em 0;
+}
+
+.body .text button{
+    background-color: transparent;
+    color: black;
+    border: 2px solid black;
+    border-radius:11px ;
+    padding: 4px 12px;
+}
+
+.app{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    column-gap: 1em;
+}
+
+.app h5{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+    margin-top: 6em ;
+    margin-bottom: 1em;
+}
+
+.app h3{
+    color: green;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size:40px;
+    text-align: center;
+    margin-bottom: 1em;
+}
+
+.service{
+    display: flex;
+    justify-content: center;
+    column-gap: 2px;
+    background-color: rgb(250, 234, 215);
+    margin-top: 100px;
+    padding:50px 100px;
+}
+
+.service div img{
+    width: 80%;
+   margin-left: 4em;
+}
+
+.service h4{
+     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: black;
+    font-size: 24px;
+    text-align: center;
+    padding-top: 30px;
+}
+
+.service p{
+     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    padding: 1em 0;
+}
+
+.service button{
+    background-color: transparent;
+    color: black;
+    border: 2px solid black;
+    border-radius:11px ;
+    padding: 4px 12px;
+}
+
+footer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.footer .social img {
+    border-radius: 100%;
+    width:20px;
+    margin-top: 20px;
+    transition: all .3s ease-in-out;
+}
+
+footer .social img:hover{
+    color: bisque;
+}
+
+footer div ul{
+    display: flex;
+    list-style: none;
+    gap: 3em;
+}
+footer .list{
+   display: flex;
+   justify-content:center;
+   padding-right: 16px;
+   padding: 6px 0;
+   color: rgba(0, 0, 0, 0.518);
+}
+
+footer .copyright{
+    color: rgba(0, 0, 0, 0.479);
+    padding: 10px;
+}
+
+@media (max-width:880px){
+    nav ul{
+        display: none;
+    }
+     .container-fluid {
+        padding-left: 40px;
+        padding-right: 40px;
+    }
+    .flexbox-container {
+        flex-direction: column;
+    }
+}
